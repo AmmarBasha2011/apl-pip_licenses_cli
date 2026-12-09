@@ -1,20 +1,20 @@
 {
-  "name": "pip_licenses_cli",
-  "package": "pip-licenses-cli",
-  "version": "1.0.0",
-  "title": "مكتبة pip_licenses_cli — مكتبة piplicenses للغة APL للغة APL",
-  "description": "مكتبة piplicenses للغة APL. كلمات عربية للغة APL تلف حزمة piplicenses.",
-  "entry": "pip_licenses_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pip-licenses-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pip_licenses_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pip_licenses_cli"
+ "name": "pip_licenses_cli",
+ "package": "pip-licenses-cli",
+ "version": "1.0.0",
+ "title": "مكتبة pip_licenses_cli للغة APL",
+ "description": "مكتبة piplicenses للغة APL. كلمات عربية للغة APL تلف حزمة piplicenses.",
+ "entry": "pip_licenses_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pip-licenses-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pip_licenses_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pip_licenses_cli"
 }
